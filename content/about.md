@@ -31,7 +31,7 @@ In addition to AWS, I have also explored Google Cloud and Oracle Cloud environme
 I've earned two AWS certifications:
 
 - **[AWS Certified Solutions Architect](https://www.credly.com/badges/607a3b93-5c40-4de3-a044-9005cb4c8e3b/public_url)**
-- **AWS Certified DevOps Engineer – Professional**
+- **[AWS Certified DevOps Engineer – Professional](https://www.credly.com/badges/e0225ee4-ae73-424a-aa57-a92ae520f6f3/public_url)**
 
 ## Technologies I work with
 
