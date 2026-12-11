@@ -1,0 +1,7 @@
+<div class="about-card contact-row">
+  <div class="about-card-icon"><i class="{{ .Get "icon" }}" aria-hidden="true"></i></div>
+  <div class="about-card-body">
+    <h3>{{ with .Get "url" }}<a href="{{ . }}">{{ $.Get "title" }}</a>{{ else }}{{ .Get "title" }}{{ end }}</h3>
+    {{ with .Inner }}<div class="about-card-description">{{ $.Page.RenderString (dict "display" "block") (strings.TrimSpace .) }}</div>{{ end }}
+  </div>
+</div>
