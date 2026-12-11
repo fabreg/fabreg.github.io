@@ -1,0 +1,13 @@
+<div class="about-skills">
+{{ range (slice
+  (dict "icon" "fa-solid fa-cloud" "name" "Cloud and infrastructure" "items" (slice "AWS" "Linux" "Networking" "Terraform"))
+  (dict "icon" "fa-solid fa-code" "name" "Automation and development" "items" (slice "Python" "Bash" "SQL" "HTML" "CSS"))
+  (dict "icon" "fa-solid fa-gears" "name" "DevOps" "items" (slice "Docker" "GitHub Actions" "Jenkins" "CI/CD"))
+  (dict "icon" "fa-solid fa-server" "name" "Operations" "items" (slice "Monitoring" "Troubleshooting" "Self-hosting" "System administration"))
+) }}
+  <div class="about-skill-group">
+    <h3><i class="{{ .icon }}" aria-hidden="true"></i> {{ .name }}</h3>
+    <ul class="about-chips" aria-label="{{ .name }}">{{ range .items }}<li>{{ . }}</li>{{ end }}</ul>
+  </div>
+{{ end }}
+</div>

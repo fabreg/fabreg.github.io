@@ -1,0 +1,11 @@
+<div class="about-card">
+  <div class="about-card-icon"><i class="{{ .Get "icon" }}" aria-hidden="true"></i></div>
+  <div class="about-card-body">
+    <h3>{{ .Get "title" }}</h3>
+    {{ with .Inner }}<div class="about-card-description">{{ $.Page.RenderString (dict "display" "block") (strings.TrimSpace .) }}</div>{{ end }}
+    <div class="about-card-links">
+      <a href="{{ .Get "link" }}">{{ .Get "label" }} <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+      {{ with .Get "secondary" }}<a href="{{ . }}"><i class="fa-brands fa-github" aria-hidden="true"></i> {{ $.Get "secondaryLabel" }}</a>{{ end }}
+    </div>
+  </div>
+</div>

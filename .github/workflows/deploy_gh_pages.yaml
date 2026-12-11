@@ -48,6 +48,9 @@ jobs:
         run: |
           test -s public/index.html
           test -s public/posts/index.html
+          test -s public/about/index.html
+          grep -q 'about-card-icon' public/about/index.html
+          grep -q 'about-chips' public/about/index.html
           test -s public/posts/garmin-zwift-sync/index.html
           grep -q 'PrivacyPolicy' public/index.html
           grep -q 'Garmin Zwift Sync' public/posts/garmin-zwift-sync/index.html
