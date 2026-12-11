@@ -52,6 +52,24 @@ jobs:
           grep -q 'PrivacyPolicy' public/index.html
           grep -q 'Garmin Zwift Sync' public/posts/garmin-zwift-sync/index.html
           test -n "$(find public -name '*.css' -type f -size +0c -print -quit)"
+      - name: Browser preview checks
+        if: github.event_name == 'pull_request'
+        run: |
+          npm install --prefix "$RUNNER_TEMP/preview" --no-audit --no-fund playwright@1.57.0
+          "$RUNNER_TEMP/preview/node_modules/.bin/playwright" install --with-deps chromium
+          hugo --baseURL http://127.0.0.1:8000/ --destination "$RUNNER_TEMP/preview-site"
+          python3 -m http.server 8000 --bind 127.0.0.1 --directory "$RUNNER_TEMP/preview-site" &
+          server_pid=$!
+          trap 'kill "$server_pid" 2>/dev/null || true' EXIT
+          mkdir -p "$RUNNER_TEMP/preview-screenshots"
+          NODE_PATH="$RUNNER_TEMP/preview/node_modules" node scripts/browser-preview.cjs "$RUNNER_TEMP/preview-screenshots"
+      - name: Upload browser previews
+        if: github.event_name == 'pull_request' && always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: browser-previews
+          path: ${{ runner.temp }}/preview-screenshots
+          retention-days: 7
       - name: Upload Pages artifact
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
