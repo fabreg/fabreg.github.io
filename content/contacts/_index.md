@@ -1,17 +1,22 @@
 ---
 title: "Contact Me"
 layout: "contacts"
+description: "Get in touch with me about DevOps, cloud infrastructure and open source projects."
 ---
 
-You can connnect with me via [LinkedIn](https://www.linkedin.com/in/fabrizioregalli/).
+I'm always happy to connect with people who share an interest in DevOps, cloud infrastructure, Linux and open source.
 
-If you can send an email, do hit one to fabreg(at)gmail(dot)com!
+## Get in touch
 
-You can also interact with me via various platforms.
+- **[LinkedIn](https://www.linkedin.com/in/fabrizioregalli/)** — professional networking and collaborations.
+- **Email** — fabreg(at)gmail(dot)com
+- **[Schedule a call](https://calendly.com/fabrizioregalli/30min)** — if you prefer a conversation.
 
- - [Twitter](https://twitter.com/riztwi)  
- - Telegram  
- - [Discord](https://discordapp.com/users/1207722244177002566)   
+## Find me online
 
+- **[GitHub](https://github.com/fabreg/)** — my open source projects, contributions and technical experiments.
+- **[GitLab](https://gitlab.com/fabreg/)** — code and repositories.
+- **[Discord](https://discordapp.com/users/1207722244177002566)** — informal technical conversations.
+- **[Strava](https://www.strava.com/athletes/25687938)** — cycling and life away from the keyboard.
 
-Feel free to [schedule a call](https://calendly.com/fabrizioregalli/30min) at your convenience, for a detailed discussion or personalized consultation.
+For questions or bug reports about a specific open source project, please use its GitHub issue tracker so others can benefit from the discussion.
