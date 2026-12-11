@@ -24,7 +24,14 @@ My professional background spans on-premises and cloud infrastructure, with a fo
 - Evaluating technologies, troubleshooting production systems and documenting technical solutions.
 - Working across infrastructure engineering, DevOps and site reliability engineering (SRE).
 
-I've earned an [AWS Solutions Architect certification](https://www.credly.com/badges/607a3b93-5c40-4de3-a044-9005cb4c8e3b/public_url) and have also explored Google Cloud and Oracle Cloud environments.
+In addition to AWS, I have also explored Google Cloud and Oracle Cloud environments.
+
+## Certifications
+
+I've earned two AWS certifications:
+
+- **[AWS Certified Solutions Architect](https://www.credly.com/badges/607a3b93-5c40-4de3-a044-9005cb4c8e3b/public_url)**
+- **AWS Certified DevOps Engineer – Professional**
 
 ## Technologies I work with
 
