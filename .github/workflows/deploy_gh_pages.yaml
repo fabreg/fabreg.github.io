@@ -65,7 +65,7 @@ jobs:
           NODE_PATH="$RUNNER_TEMP/preview/node_modules" node scripts/browser-preview.cjs "$RUNNER_TEMP/preview-screenshots"
       - name: Upload browser previews
         if: github.event_name == 'pull_request' && always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: browser-previews
           path: ${{ runner.temp }}/preview-screenshots
